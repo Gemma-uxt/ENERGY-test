@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 01:43",
-  "measured_at": "2026-12-03 00:30",
+  "updated_at": "2026-12-04 03:30",
+  "measured_at": "2026-12-04 02:00",
   "delayed": false,
   "units": [
     {
@@ -85,19 +85,19 @@
       "id": "GS E&R 반월 배출구11",
       "status": "off",
       "today_h": 0.0,
-      "yday_h": 0.5
+      "yday_h": 0.0
     },
     {
       "id": "위례열병합",
       "status": "off",
       "today_h": 0.0,
-      "yday_h": 0.5
+      "yday_h": 0.0
     },
     {
       "id": "하남열병합",
       "status": "off",
       "today_h": 0.0,
-      "yday_h": 0.5
+      "yday_h": 0.0
     },
     {
       "id": "DS파워",
@@ -125,13 +125,13 @@
     },
     {
       "id": "포천민자발전",
-      "status": "nodata",
-      "today_h": 0.0,
-      "yday_h": 0.5
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "동두천드림파워 1호기",
-      "status": "nodata",
+      "status": "off",
       "today_h": 0.0,
       "yday_h": 0.0
     },
@@ -139,7 +139,7 @@
       "id": "동두천드림파워 2호기",
       "status": "off",
       "today_h": 0.0,
-      "yday_h": 0.5
+      "yday_h": 0.0
     },
     {
       "id": "통영에코파워",
@@ -149,8 +149,8 @@
     },
     {
       "id": "울산GPS(SK가스)",
-      "status": "nodata",
-      "today_h": 0.0,
+      "status": "on",
+      "today_h": 0.5,
       "yday_h": 0.0
     }
   ],
