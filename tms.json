@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 00:59",
-  "measured_at": "2026-12-08 23:30",
+  "updated_at": "2026-12-09 10:46",
+  "measured_at": "2026-12-09 09:30",
   "delayed": false,
   "units": [
     {
@@ -11,85 +11,85 @@
     },
     {
       "id": "광명사업단",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "안산도시개발",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.0
     },
     {
       "id": "GS파워 안양 1호기",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.0
     },
     {
       "id": "GS파워 안양 2호기",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "GS파워 부천",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.0
     },
     {
       "id": "청라에너지",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "인천종합에너지",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "위드인천에너지",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.0
     },
     {
       "id": "GS E&R 반월 배출구1",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "GS E&R 반월 배출구2",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "GS E&R 반월 배출구3",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "GS E&R 반월 배출구4",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.0
     },
     {
       "id": "GS E&R 반월 배출구11",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "위례열병합",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
@@ -101,58 +101,83 @@
     },
     {
       "id": "DS파워",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "평택에너지앤파워(E1)",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "포천파워 1호기",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "포천파워 2호기",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "포천민자발전",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 1.0
     },
     {
       "id": "동두천드림파워 1호기",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "동두천드림파워 2호기",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "통영에코파워",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "울산GPS(SK가스)",
-      "status": "on",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.5
     }
   ],
-  "errors": []
+  "errors": [
+    "광명사업단: 검색 결과 0건",
+    "안산도시개발: 검색 결과 0건",
+    "GS파워 안양 1호기: 검색 결과 0건",
+    "GS파워 안양 2호기: 검색 결과 0건",
+    "GS파워 부천: 검색 결과 0건",
+    "청라에너지: 검색 결과 0건",
+    "인천종합에너지: 검색 결과 0건",
+    "위드인천에너지: 검색 결과 0건",
+    "GS E&R 반월 배출구1: 검색 결과 0건",
+    "GS E&R 반월 배출구2: 검색 결과 0건",
+    "GS E&R 반월 배출구3: 검색 결과 0건",
+    "GS E&R 반월 배출구4: 검색 결과 0건",
+    "GS E&R 반월 배출구11: 검색 결과 0건",
+    "위례열병합: 검색 결과 0건",
+    "하남열병합: 검색 결과 0건",
+    "DS파워: 검색 결과 0건",
+    "평택에너지앤파워(E1): 검색 결과 0건",
+    "포천파워 1호기: 검색 결과 0건",
+    "포천파워 2호기: 검색 결과 0건",
+    "포천민자발전: 검색 결과 0건",
+    "동두천드림파워 1호기: 검색 결과 0건",
+    "동두천드림파워 2호기: 검색 결과 0건",
+    "통영에코파워: 검색 결과 0건",
+    "울산GPS(SK가스): 검색 결과 0건"
+  ]
 }
