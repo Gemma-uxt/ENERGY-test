@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 22:44",
-  "measured_at": "2026-12-09 21:30",
+  "updated_at": "2026-12-10 13:41",
+  "measured_at": "2026-12-10 12:30",
   "delayed": false,
   "units": [
     {
@@ -11,9 +11,9 @@
     },
     {
       "id": "광명사업단",
-      "status": "off",
-      "today_h": 0.0,
-      "yday_h": 1.0
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "안산도시개발",
@@ -31,11 +31,11 @@
       "id": "GS파워 안양 2호기",
       "status": "on",
       "today_h": 0.5,
-      "yday_h": 1.0
+      "yday_h": 0.5
     },
     {
       "id": "GS파워 부천",
-      "status": "nodata",
+      "status": "off",
       "today_h": 0.0,
       "yday_h": 0.0
     },
@@ -43,13 +43,13 @@
       "id": "청라에너지",
       "status": "on",
       "today_h": 0.5,
-      "yday_h": 1.0
+      "yday_h": 0.5
     },
     {
       "id": "인천종합에너지",
-      "status": "on",
-      "today_h": 0.5,
-      "yday_h": 1.0
+      "status": "nodata",
+      "today_h": 0.0,
+      "yday_h": 0.5
     },
     {
       "id": "위드인천에너지",
@@ -61,85 +61,85 @@
       "id": "GS E&R 반월 배출구1",
       "status": "on",
       "today_h": 0.5,
-      "yday_h": 1.0
+      "yday_h": 0.5
     },
     {
       "id": "GS E&R 반월 배출구2",
       "status": "on",
       "today_h": 0.5,
-      "yday_h": 1.0
-    },
-    {
-      "id": "GS E&R 반월 배출구3",
-      "status": "off",
-      "today_h": 0.0,
       "yday_h": 0.5
     },
     {
+      "id": "GS E&R 반월 배출구3",
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
+    },
+    {
       "id": "GS E&R 반월 배출구4",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
       "yday_h": 0.0
     },
     {
       "id": "GS E&R 반월 배출구11",
-      "status": "on",
-      "today_h": 0.5,
+      "status": "off",
+      "today_h": 0.0,
       "yday_h": 0.5
     },
     {
       "id": "위례열병합",
       "status": "on",
       "today_h": 0.5,
-      "yday_h": 1.0
+      "yday_h": 0.5
     },
     {
       "id": "하남열병합",
-      "status": "off",
-      "today_h": 0.0,
-      "yday_h": 0.5
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "DS파워",
       "status": "on",
       "today_h": 0.5,
-      "yday_h": 1.0
+      "yday_h": 0.5
     },
     {
       "id": "평택에너지앤파워(E1)",
-      "status": "off",
+      "status": "nodata",
       "today_h": 0.0,
-      "yday_h": 0.5
+      "yday_h": 0.0
     },
     {
       "id": "포천파워 1호기",
-      "status": "off",
-      "today_h": 0.0,
-      "yday_h": 0.5
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "포천파워 2호기",
-      "status": "off",
-      "today_h": 0.0,
-      "yday_h": 0.5
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "포천민자발전",
-      "status": "nodata",
-      "today_h": 0.0,
-      "yday_h": 1.0
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "동두천드림파워 1호기",
-      "status": "nodata",
-      "today_h": 0.0,
-      "yday_h": 0.5
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "동두천드림파워 2호기",
-      "status": "off",
-      "today_h": 0.0,
-      "yday_h": 0.5
+      "status": "on",
+      "today_h": 0.5,
+      "yday_h": 0.0
     },
     {
       "id": "통영에코파워",
