@@ -1,270 +1,294 @@
 {
-  "updated_at": "2026-12-14 18:48",
+  "updated_at": "2026-12-16 00:53",
   "yday": {
-    "date": "2026-12-13",
-    "avg": 100.38,
-    "wavg": 100.74,
-    "max": 125.98,
-    "max_h": 23,
-    "min": 94.06,
-    "min_h": 3,
-    "demand_max": 62016.0,
+    "date": "2026-12-15",
+    "avg": 149.74,
+    "wavg": 153.53,
+    "max": 198.79,
+    "max_h": 11,
+    "min": 99.36,
+    "min_h": 2,
+    "demand_max": 76480.0,
     "hours": [
       {
         "h": 1,
-        "smp": 106.96,
-        "demand": 56063.0
+        "smp": 101.07,
+        "demand": 60739.0
       },
       {
         "h": 2,
-        "smp": 99.7,
-        "demand": 53184.0
+        "smp": 99.36,
+        "demand": 58343.0
       },
       {
         "h": 3,
-        "smp": 94.06,
-        "demand": 51699.0
+        "smp": 99.36,
+        "demand": 57078.0
       },
       {
         "h": 4,
-        "smp": 94.06,
-        "demand": 50899.0
+        "smp": 99.36,
+        "demand": 56309.0
       },
       {
         "h": 5,
-        "smp": 94.06,
-        "demand": 51022.0
+        "smp": 99.36,
+        "demand": 56588.0
       },
       {
         "h": 6,
-        "smp": 94.06,
-        "demand": 51947.0
+        "smp": 99.36,
+        "demand": 58173.0
       },
       {
         "h": 7,
-        "smp": 94.44,
-        "demand": 53390.0
-      },
-      {
-        "h": 8,
-        "smp": 94.44,
-        "demand": 54539.0
-      },
-      {
-        "h": 9,
-        "smp": 94.06,
-        "demand": 54678.0
-      },
-      {
-        "h": 10,
-        "smp": 94.06,
-        "demand": 54233.0
-      },
-      {
-        "h": 11,
-        "smp": 94.06,
-        "demand": 54769.0
-      },
-      {
-        "h": 12,
-        "smp": 94.06,
-        "demand": 53925.0
-      },
-      {
-        "h": 13,
-        "smp": 94.06,
-        "demand": 53846.0
-      },
-      {
-        "h": 14,
-        "smp": 94.06,
-        "demand": 54457.0
-      },
-      {
-        "h": 15,
-        "smp": 94.06,
-        "demand": 55709.0
-      },
-      {
-        "h": 16,
-        "smp": 94.44,
-        "demand": 56525.0
-      },
-      {
-        "h": 17,
-        "smp": 99.72,
-        "demand": 58232.0
-      },
-      {
-        "h": 18,
-        "smp": 106.96,
-        "demand": 61127.0
-      },
-      {
-        "h": 19,
-        "smp": 106.96,
-        "demand": 61823.0
-      },
-      {
-        "h": 20,
-        "smp": 106.96,
+        "smp": 99.36,
         "demand": 62016.0
       },
       {
+        "h": 8,
+        "smp": 180.94,
+        "demand": 67949.0
+      },
+      {
+        "h": 9,
+        "smp": 184.48,
+        "demand": 74526.0
+      },
+      {
+        "h": 10,
+        "smp": 195.22,
+        "demand": 76480.0
+      },
+      {
+        "h": 11,
+        "smp": 198.79,
+        "demand": 75762.0
+      },
+      {
+        "h": 12,
+        "smp": 193.83,
+        "demand": 74024.0
+      },
+      {
+        "h": 13,
+        "smp": 182.22,
+        "demand": 70597.0
+      },
+      {
+        "h": 14,
+        "smp": 182.11,
+        "demand": 73099.0
+      },
+      {
+        "h": 15,
+        "smp": 182.0,
+        "demand": 73771.0
+      },
+      {
+        "h": 16,
+        "smp": 182.0,
+        "demand": 74003.0
+      },
+      {
+        "h": 17,
+        "smp": 182.45,
+        "demand": 74702.0
+      },
+      {
+        "h": 18,
+        "smp": 182.22,
+        "demand": 74410.0
+      },
+      {
+        "h": 19,
+        "smp": 182.32,
+        "demand": 73320.0
+      },
+      {
+        "h": 20,
+        "smp": 181.59,
+        "demand": 71484.0
+      },
+      {
         "h": 21,
-        "smp": 106.96,
-        "demand": 60980.0
+        "smp": 149.43,
+        "demand": 69249.0
       },
       {
         "h": 22,
-        "smp": 106.96,
-        "demand": 59559.0
+        "smp": 121.15,
+        "demand": 66978.0
       },
       {
         "h": 23,
-        "smp": 125.98,
-        "demand": 58850.0
+        "smp": 107.85,
+        "demand": 66214.0
       },
       {
         "h": 24,
-        "smp": 123.98,
-        "demand": 57818.0
+        "smp": 107.85,
+        "demand": 64885.0
       }
     ]
   },
   "prev": {
-    "date": "2026-12-12",
-    "avg": 108.69,
-    "wavg": 109.24,
-    "max": 121.52,
-    "max_h": 24,
-    "min": 90.9,
-    "min_h": 13,
-    "demand_max": 64109.0,
+    "date": "2026-12-14",
+    "avg": 147.51,
+    "wavg": 152.68,
+    "max": 197.14,
+    "max_h": 10,
+    "min": 94.63,
+    "min_h": 1,
+    "demand_max": 75675.0,
     "hours": [
       {
         "h": 1,
-        "smp": 115.48,
-        "demand": 60695.0
+        "smp": 94.63,
+        "demand": 54981.0
       },
       {
         "h": 2,
-        "smp": 98.48,
-        "demand": 57791.0
+        "smp": 94.63,
+        "demand": 52239.0
       },
       {
         "h": 3,
-        "smp": 98.45,
-        "demand": 56359.0
+        "smp": 94.63,
+        "demand": 51055.0
       },
       {
         "h": 4,
-        "smp": 98.48,
-        "demand": 55444.0
+        "smp": 94.63,
+        "demand": 51200.0
       },
       {
         "h": 5,
-        "smp": 98.48,
-        "demand": 55422.0
+        "smp": 94.63,
+        "demand": 51798.0
       },
       {
         "h": 6,
-        "smp": 98.48,
-        "demand": 55977.0
+        "smp": 94.63,
+        "demand": 54559.0
       },
       {
         "h": 7,
-        "smp": 109.15,
-        "demand": 57470.0
+        "smp": 100.55,
+        "demand": 59029.0
       },
       {
         "h": 8,
-        "smp": 119.26,
-        "demand": 59133.0
+        "smp": 116.59,
+        "demand": 66638.0
       },
       {
         "h": 9,
-        "smp": 108.9,
-        "demand": 58911.0
+        "smp": 183.22,
+        "demand": 74086.0
       },
       {
         "h": 10,
-        "smp": 94.52,
-        "demand": 56138.0
+        "smp": 197.14,
+        "demand": 75675.0
       },
       {
         "h": 11,
-        "smp": 119.11,
-        "demand": 52823.0
+        "smp": 196.13,
+        "demand": 74494.0
       },
       {
         "h": 12,
-        "smp": 92.84,
-        "demand": 50300.0
+        "smp": 197.14,
+        "demand": 72896.0
       },
       {
         "h": 13,
-        "smp": 90.9,
-        "demand": 47953.0
+        "smp": 183.53,
+        "demand": 69343.0
       },
       {
         "h": 14,
-        "smp": 119.26,
-        "demand": 50095.0
+        "smp": 188.63,
+        "demand": 72290.0
       },
       {
         "h": 15,
-        "smp": 94.52,
-        "demand": 52879.0
+        "smp": 182.58,
+        "demand": 73568.0
       },
       {
         "h": 16,
-        "smp": 94.52,
-        "demand": 56886.0
+        "smp": 182.15,
+        "demand": 73917.0
       },
       {
         "h": 17,
-        "smp": 119.26,
-        "demand": 61320.0
+        "smp": 182.53,
+        "demand": 74845.0
       },
       {
         "h": 18,
-        "smp": 119.26,
-        "demand": 63527.0
+        "smp": 182.58,
+        "demand": 75095.0
       },
       {
         "h": 19,
-        "smp": 119.26,
-        "demand": 64109.0
+        "smp": 182.58,
+        "demand": 73892.0
       },
       {
         "h": 20,
-        "smp": 119.26,
-        "demand": 63464.0
+        "smp": 182.79,
+        "demand": 71897.0
       },
       {
         "h": 21,
-        "smp": 119.26,
-        "demand": 62166.0
+        "smp": 177.94,
+        "demand": 69019.0
       },
       {
         "h": 22,
-        "smp": 119.26,
-        "demand": 60871.0
+        "smp": 114.23,
+        "demand": 66718.0
       },
       {
         "h": 23,
-        "smp": 120.64,
-        "demand": 61067.0
+        "smp": 113.97,
+        "demand": 66405.0
       },
       {
         "h": 24,
-        "smp": 121.52,
-        "demand": 60226.0
+        "smp": 108.3,
+        "demand": 64580.0
       }
     ]
   },
   "week": [
+    {
+      "date": "2026-12-15",
+      "holiday": false,
+      "holiday_name": "",
+      "wavg": 153.53,
+      "max": 198.79,
+      "min": 99.36,
+      "cap": null,
+      "peak": null,
+      "peak_h": null,
+      "reserve": null
+    },
+    {
+      "date": "2026-12-14",
+      "holiday": false,
+      "holiday_name": "",
+      "wavg": 152.68,
+      "max": 197.14,
+      "min": 94.63,
+      "cap": 104402.0,
+      "peak": 79808.0,
+      "peak_h": "17",
+      "reserve": 30.8
+    },
     {
       "date": "2026-12-13",
       "holiday": true,
@@ -281,9 +305,9 @@
       "date": "2026-12-12",
       "holiday": true,
       "holiday_name": "",
-      "wavg": 109.24,
-      "max": 121.52,
-      "min": 90.9,
+      "wavg": null,
+      "max": null,
+      "min": null,
       "cap": 98830.0,
       "peak": 66677.0,
       "peak_h": "19",
@@ -305,9 +329,9 @@
       "date": "2026-12-10",
       "holiday": false,
       "holiday_name": "",
-      "wavg": 165.01,
-      "max": 191.17,
-      "min": 113.55,
+      "wavg": null,
+      "max": null,
+      "min": null,
       "cap": 103196.0,
       "peak": 81276.0,
       "peak_h": "11",
@@ -324,44 +348,21 @@
       "peak": 79510.0,
       "peak_h": "11",
       "reserve": 28.9
-    },
-    {
-      "date": "2026-12-08",
-      "holiday": false,
-      "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
-      "cap": 101535.0,
-      "peak": 79125.0,
-      "peak_h": "11",
-      "reserve": 28.3
-    },
-    {
-      "date": "2026-12-07",
-      "holiday": false,
-      "holiday_name": "",
-      "wavg": 154.18,
-      "max": 193.07,
-      "min": 97.11,
-      "cap": 100132.0,
-      "peak": 77807.0,
-      "peak_h": "15",
-      "reserve": 28.7
     }
   ],
   "sample": {
-    "date": "20261213",
-    "jlfd": 616.0,
-    "slfd": 56679.0,
+    "date": "20261215",
+    "jlfd": 640.0,
+    "slfd": 61379.0,
     "hour": "01",
     "areaName": "육지",
-    "smp": 106.96,
+    "smp": 101.07,
     "rn": 1,
-    "mlfd": 56063.0
+    "mlfd": 60739.0
   },
   "errors": [
-    "SMP 20261209: Remote end closed connection without response",
-    "SMP 20261208: Remote end closed connection without response"
+    "SMP 20261212: Remote end closed connection without response",
+    "SMP 20261210: Remote end closed connection without response",
+    "SMP 20261209: Remote end closed connection without response"
   ]
 }
