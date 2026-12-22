@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-21 09:53",
+  "updated_at": "2026-12-22 11:59",
   "yday": null,
   "prev": null,
   "week": [
+    {
+      "date": "2026-12-21",
+      "holiday": false,
+      "holiday_name": "",
+      "wavg": null,
+      "max": null,
+      "min": null,
+      "cap": 103381.0,
+      "peak": 83735.0,
+      "peak_h": "18",
+      "reserve": 23.5
+    },
     {
       "date": "2026-12-20",
       "holiday": true,
@@ -74,29 +86,17 @@
       "peak": 79414.0,
       "peak_h": "10",
       "reserve": 32.8
-    },
-    {
-      "date": "2026-12-14",
-      "holiday": false,
-      "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
-      "cap": 104402.0,
-      "peak": 79808.0,
-      "peak_h": "17",
-      "reserve": 30.8
     }
   ],
   "sample": null,
   "errors": [
+    "SMP 20261221: <urlopen error timed out>",
     "SMP 20261220: <urlopen error timed out>",
     "SMP 20261219: <urlopen error timed out>",
     "SMP 20261218: <urlopen error timed out>",
     "SMP 20261217: <urlopen error timed out>",
     "SMP 20261216: <urlopen error timed out>",
     "SMP 20261215: <urlopen error timed out>",
-    "SMP 20261214: <urlopen error timed out>",
     "공휴일: <urlopen error timed out> (주말만 표시)"
   ]
 }
