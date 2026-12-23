@@ -1,15 +1,289 @@
 {
-  "updated_at": "2026-12-22 11:59",
-  "yday": null,
-  "prev": null,
+  "updated_at": "2026-12-23 10:56",
+  "yday": {
+    "date": "2026-12-22",
+    "avg": 124.32,
+    "wavg": 126.2,
+    "max": 193.9,
+    "max_h": 11,
+    "min": 93.34,
+    "min_h": 13,
+    "demand_max": 76639.0,
+    "hours": [
+      {
+        "h": 1,
+        "smp": 99.63,
+        "demand": 63663.0
+      },
+      {
+        "h": 2,
+        "smp": 98.61,
+        "demand": 61120.0
+      },
+      {
+        "h": 3,
+        "smp": 97.68,
+        "demand": 59411.0
+      },
+      {
+        "h": 4,
+        "smp": 97.68,
+        "demand": 59051.0
+      },
+      {
+        "h": 5,
+        "smp": 97.68,
+        "demand": 59224.0
+      },
+      {
+        "h": 6,
+        "smp": 97.68,
+        "demand": 60717.0
+      },
+      {
+        "h": 7,
+        "smp": 113.06,
+        "demand": 64492.0
+      },
+      {
+        "h": 8,
+        "smp": 140.87,
+        "demand": 70562.0
+      },
+      {
+        "h": 9,
+        "smp": 149.54,
+        "demand": 76102.0
+      },
+      {
+        "h": 10,
+        "smp": 113.63,
+        "demand": 74887.0
+      },
+      {
+        "h": 11,
+        "smp": 193.9,
+        "demand": 71948.0
+      },
+      {
+        "h": 12,
+        "smp": 104.6,
+        "demand": 68445.0
+      },
+      {
+        "h": 13,
+        "smp": 93.34,
+        "demand": 64606.0
+      },
+      {
+        "h": 14,
+        "smp": 104.6,
+        "demand": 67610.0
+      },
+      {
+        "h": 15,
+        "smp": 106.15,
+        "demand": 70944.0
+      },
+      {
+        "h": 16,
+        "smp": 120.09,
+        "demand": 74332.0
+      },
+      {
+        "h": 17,
+        "smp": 184.39,
+        "demand": 76638.0
+      },
+      {
+        "h": 18,
+        "smp": 140.87,
+        "demand": 76639.0
+      },
+      {
+        "h": 19,
+        "smp": 184.39,
+        "demand": 74983.0
+      },
+      {
+        "h": 20,
+        "smp": 184.02,
+        "demand": 73415.0
+      },
+      {
+        "h": 21,
+        "smp": 116.31,
+        "demand": 70799.0
+      },
+      {
+        "h": 22,
+        "smp": 116.31,
+        "demand": 68358.0
+      },
+      {
+        "h": 23,
+        "smp": 116.31,
+        "demand": 67916.0
+      },
+      {
+        "h": 24,
+        "smp": 112.41,
+        "demand": 66561.0
+      }
+    ]
+  },
+  "prev": {
+    "date": "2026-12-21",
+    "avg": 126.15,
+    "wavg": 129.87,
+    "max": 195.22,
+    "max_h": 9,
+    "min": 94.03,
+    "min_h": 2,
+    "demand_max": 78347.0,
+    "hours": [
+      {
+        "h": 1,
+        "smp": 100.41,
+        "demand": 57079.0
+      },
+      {
+        "h": 2,
+        "smp": 94.03,
+        "demand": 54633.0
+      },
+      {
+        "h": 3,
+        "smp": 94.03,
+        "demand": 53586.0
+      },
+      {
+        "h": 4,
+        "smp": 94.03,
+        "demand": 52648.0
+      },
+      {
+        "h": 5,
+        "smp": 94.03,
+        "demand": 53894.0
+      },
+      {
+        "h": 6,
+        "smp": 94.03,
+        "demand": 55881.0
+      },
+      {
+        "h": 7,
+        "smp": 97.85,
+        "demand": 60535.0
+      },
+      {
+        "h": 8,
+        "smp": 116.16,
+        "demand": 68720.0
+      },
+      {
+        "h": 9,
+        "smp": 195.22,
+        "demand": 76277.0
+      },
+      {
+        "h": 10,
+        "smp": 189.94,
+        "demand": 76519.0
+      },
+      {
+        "h": 11,
+        "smp": 113.13,
+        "demand": 72709.0
+      },
+      {
+        "h": 12,
+        "smp": 97.14,
+        "demand": 68870.0
+      },
+      {
+        "h": 13,
+        "smp": 97.14,
+        "demand": 64246.0
+      },
+      {
+        "h": 14,
+        "smp": 97.14,
+        "demand": 68626.0
+      },
+      {
+        "h": 15,
+        "smp": 109.5,
+        "demand": 71173.0
+      },
+      {
+        "h": 16,
+        "smp": 192.14,
+        "demand": 74782.0
+      },
+      {
+        "h": 17,
+        "smp": 189.25,
+        "demand": 78347.0
+      },
+      {
+        "h": 18,
+        "smp": 189.3,
+        "demand": 78343.0
+      },
+      {
+        "h": 19,
+        "smp": 192.14,
+        "demand": 76064.0
+      },
+      {
+        "h": 20,
+        "smp": 118.55,
+        "demand": 73932.0
+      },
+      {
+        "h": 21,
+        "smp": 118.29,
+        "demand": 71264.0
+      },
+      {
+        "h": 22,
+        "smp": 115.11,
+        "demand": 68950.0
+      },
+      {
+        "h": 23,
+        "smp": 115.11,
+        "demand": 68395.0
+      },
+      {
+        "h": 24,
+        "smp": 113.92,
+        "demand": 67034.0
+      }
+    ]
+  },
   "week": [
+    {
+      "date": "2026-12-22",
+      "holiday": false,
+      "holiday_name": "",
+      "wavg": 126.2,
+      "max": 193.9,
+      "min": 93.34,
+      "cap": 103243.0,
+      "peak": 82618.0,
+      "peak_h": "09",
+      "reserve": 25.0
+    },
     {
       "date": "2026-12-21",
       "holiday": false,
       "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
+      "wavg": 129.87,
+      "max": 195.22,
+      "min": 94.03,
       "cap": 103381.0,
       "peak": 83735.0,
       "peak_h": "18",
@@ -19,9 +293,9 @@
       "date": "2026-12-20",
       "holiday": true,
       "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
+      "wavg": 101.69,
+      "max": 110.13,
+      "min": 94.93,
       "cap": 100046.0,
       "peak": 69204.0,
       "peak_h": "19",
@@ -55,9 +329,9 @@
       "date": "2026-12-17",
       "holiday": false,
       "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
+      "wavg": 149.77,
+      "max": 196.44,
+      "min": 97.85,
       "cap": 105528.0,
       "peak": 81015.0,
       "peak_h": "10",
@@ -67,36 +341,28 @@
       "date": "2026-12-16",
       "holiday": false,
       "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
+      "wavg": 147.02,
+      "max": 197.73,
+      "min": 99.36,
       "cap": 105335.0,
       "peak": 81150.0,
       "peak_h": "15",
       "reserve": 29.8
-    },
-    {
-      "date": "2026-12-15",
-      "holiday": false,
-      "holiday_name": "",
-      "wavg": null,
-      "max": null,
-      "min": null,
-      "cap": 105478.0,
-      "peak": 79414.0,
-      "peak_h": "10",
-      "reserve": 32.8
     }
   ],
-  "sample": null,
+  "sample": {
+    "date": "20261222",
+    "jlfd": 683.0,
+    "slfd": 64346.0,
+    "hour": "01",
+    "areaName": "육지",
+    "smp": 99.63,
+    "rn": 1,
+    "mlfd": 63663.0
+  },
   "errors": [
-    "SMP 20261221: <urlopen error timed out>",
-    "SMP 20261220: <urlopen error timed out>",
-    "SMP 20261219: <urlopen error timed out>",
-    "SMP 20261218: <urlopen error timed out>",
-    "SMP 20261217: <urlopen error timed out>",
-    "SMP 20261216: <urlopen error timed out>",
-    "SMP 20261215: <urlopen error timed out>",
-    "공휴일: <urlopen error timed out> (주말만 표시)"
+    "SMP 20261219: Remote end closed connection without response",
+    "SMP 20261218: Remote end closed connection without response",
+    "공휴일: Remote end closed connection without response (주말만 표시)"
   ]
 }
