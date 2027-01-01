@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01 09:22",
- "delayed": false,
+ "updated_at": "2027-01-01 17:07",
+ "delayed": true,
  "latest": {
   "time": "2027-01-01 08:55",
   "values": {
@@ -8370,6 +8370,8 @@
   "fuelPwr1": 389.958,
   "fuelPwr2": 189.633
  },
- "errors": [],
- "debug": null
+ "errors": [
+  "발전원별 발전량 수집 지연: 공공데이터포털 연결이 불안정해 08:55 자료까지 표시 중입니다. 연결되면 자동으로 채워집니다."
+ ],
+ "debug": "URLError: <urlopen error timed out>"
 }
